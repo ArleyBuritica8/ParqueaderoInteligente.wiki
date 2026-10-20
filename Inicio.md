@@ -1,4 +1,5 @@
 # Parqueadero Inteligente
+## Evidencia de la interfaz gráfica
 <img width="1352" height="623" alt="image" src="https://github.com/user-attachments/assets/19386f95-978c-4298-874c-f916f7663f06" />
 
 
