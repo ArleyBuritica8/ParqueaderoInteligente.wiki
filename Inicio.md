@@ -1,5 +1,8 @@
 # Parqueadero Inteligente
 ## Evidencia de la interfaz gráfica
+El visualizador del Parqueadero Inteligente muestra en tiempo real el estado de las celdas de estacionamiento. Las celdas ocupadas se identifican con color rojo y las disponibles con color verde.
+
+La interfaz presenta la placa del vehículo, la hora de entrada y el resumen de la capacidad total, las celdas ocupadas y las disponibles. La información se actualiza automáticamente mediante la biblioteca dinámica que consulta el estado generado por el servidor en C++.
 <img width="1352" height="623" alt="image" src="https://github.com/user-attachments/assets/19386f95-978c-4298-874c-f916f7663f06" />
 
 
